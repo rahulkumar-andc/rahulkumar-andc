@@ -1,7 +1,7 @@
-### `whoami` — Rahul Kumar (`VILLEN`)
+## `whoami` — Rahul Kumar (`VILLEN`)
 
 Cybersecurity Researcher · Ethical Hacker · Builder  
-Delhi, India · BSc Physical Science, ANDC (University of Delhi) · Arch Linux
+Delhi, India · BSc Physical Science, ANDC (University of Delhi) · Ubuntu
 
 > *"I guess I... I'm afraid."* — **Arthur Morgan**  
 > *"Take a gamble that love exists, and do a loving act."* — **Sister Calderón**  
